@@ -46,7 +46,6 @@ Thumbs.db
 # Logs
 *.log
 logs/
-*.md
 dice-app-md/
 backend/.venv/
 backend/venv/
